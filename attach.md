@@ -1,4 +1,3 @@
-# attach
 `attach` is a command that exists in the **imgtool** shell that allows you to specify the location of a disk image in your host environment. This disk image does not need to currently exist.
 
 An example of the attach command is
