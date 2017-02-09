@@ -1,4 +1,4 @@
-`touch` is a command that exists in the **imgtool** shell that allows you to update access information for a file on the disk image that is currently mounted in the sandbox environment. It operates largely the same as the UNIX [ls(1)](http://man7.org/linux/man-pages/man1/touch.1.html).
+`touch` is a command that exists in the **imgtool** shell that allows you to update access information for a file on the disk image that is currently mounted in the sandbox environment. It operates largely the same as the UNIX [ls(1)](http://man7.org/linux/man-pages/man1/touch.1.html) program.
 
 An example of the `touch` command is
 
