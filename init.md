@@ -7,7 +7,7 @@ init -b 512 -c 2880
 ```
 
 ### Details
-The `init` command is dependant on a disk image being attached to **imgtool**. If a disk image is not attached then the command will fail. See the [[`attach`|attach]] command for details.
+The `init` command is dependant on a disk image being attached to **imgtool**. If a disk image is not attached then the command will fail. See the [[attach]] command for details.
 
 | Argument | Description |
 |---|---|
