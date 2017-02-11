@@ -11,7 +11,7 @@ The `touch` command is dependant on a valid file system being currently mounted.
 
 | Argument | Description |
 |---|---|
-| mount | The command itself. |
+| touch | The command itself. |
 
 
 ### Notes
