@@ -12,6 +12,9 @@ The `touch` command is dependant on a valid file system being currently mounted.
 | Argument | Description |
 |---|---|
 | touch | The command itself. |
+| -a | **Only** update the access time of the file. |
+| -c | Do **not** create the file |
+| -m | **Only** update the modification time of the file. |
 
 
 ### Notes
