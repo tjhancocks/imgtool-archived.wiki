@@ -18,4 +18,13 @@ $ imgtool
 <unmounted> # set GRUB_PATH "~/Documents/grub-0.97"
 ```
 
-Both of these methods will set the variable `GRUB_PATH` in the shell so that the installation command (`grub install`) can find the appropriate files.
+Both of these methods will set the variable `GRUB_PATH` in the shell so that the installation command (`grub`) can find the appropriate files.
+
+### Installation
+The actual command for installing GRUB on your disk image is [[grub]]. The command itself takes a number of different arguments, and these can be used to help customise your GRUB installation. Below is an example of the command being used.
+
+```
+grub -d /system -c /system/grub.cfg -n "My OS" -r (fd0) -k /system/kernel
+```
+
+This will go through and configure and write GRUB to the device and file system. It specifies the directory into which GRUB should be installed, where the configuration file should be located as well as the name, root and location of your OS and Kernel. This information is used to construct a configuration file for your OS.
